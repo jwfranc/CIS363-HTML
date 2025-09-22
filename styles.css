@@ -1,0 +1,146 @@
+body {
+    color: #939393 !important;
+    font-family: 'Roboto', sans-serif !important;
+    background-color: black !important;
+}
+
+a {
+    color: #e8e8e8 !important;
+    text-decoration: none !important;
+}
+
+a:hover {
+    color: #e64141;
+    text-decoration: none;
+}
+
+/*Top Contact Header styles*/
+.topContactHeader {
+    background-color: #5CACEE;
+    padding-top: 4px;
+    padding-bottom: 8px;
+    color: black;
+}
+
+.afterIcon {
+    display: inline;
+}
+
+.socialIcons {
+    text-align: right;
+}
+
+.socialIcons i {
+    color: black;
+    text-align: center;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    width: 25px;
+}
+
+.topLogoNav {
+    padding-top: 12px;
+}
+
+.topNav {
+    text-align: center;
+    background-color: #5CACEE;
+    margin-left: 0px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+}
+
+.topNav li {
+    display: inline;
+    padding-left: 0px;
+    padding-right: 20px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.topNav li:hover {
+    background-color: black;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+.topLogo {
+    padding-right: 50px;
+    border-radius: 50%;
+}
+
+.footer {
+    margin-top: 50px;
+    padding-top: 4px;
+    background-color: #5CACEE;
+    color: black;
+    text-align: center !important;
+}
+
+td {
+    vertical-align: top;
+}
+
+td.right {
+    text-align: right;
+    width: 30%;
+}
+
+
+
+.form-container {
+    width: 50%;
+    margin: auto;
+    padding: 2%;
+    border: 1px solid #f7f7f7;
+}
+
+label {
+    display: block;
+    margin-top: 25px;
+    font-size: 1rem;
+}
+
+input,
+textarea {
+    width: 80%;
+    padding: 15px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 82.5%;
+    height: 50px;
+    border-radius: 5px;
+    color: #fff;
+    background: red;
+    line-height: 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 1px solid red;
+    margin-top: 25px;
+    transition: color .4s ease-out, background .4s ease-out;
+}
+
+button:hover {
+    color: red;
+    background: #fff;
+}
+
+.errors {
+    display: block;
+    color: red;
+    margin-top: 5px;
+}
+
+.error {
+    -webkit-transition: .2s;
+    -moz-transition: .2s;
+    -ms-transition: .2s;
+    -o-transition: .2s;
+    transition: .2s;
+    box-shadow: 0 0 15px 0 rgba(255, 36, 0, 1);
+}

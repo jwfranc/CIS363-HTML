@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>John Francis</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!--local styles-->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Bootstrap CSS-->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <!--FontAwesome Icons-->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css" integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+    <!-- JavaScript file -->
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <!--Header Template-->
+    <div class="topContactHeader">
+        <!--Top contact header-->
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <i class="fas fa-phone"></i>
+                    <p class="afterIcon">1-815-374-0929</p>
+                </div>
+                <div class="col">
+                    <i class="fas fa-at"></i>
+                    <p class="afterIcon">jfrancis38@my.devry.edu</p>
+                </div>
+                <div class="col">
+                    <i class="far fa-envelope"></i>
+                    <p class="afterIcon">1207 Stonecrop Ln., Joliet, Il</p>
+                </div>
+                <div class="col socialIcons">
+                    <i class="fab fa-facebook-f socialFacebook"></i>
+                    <a href="https://www.linkedin.com/in/john-francis-540682153">
+                        <i class="fab fa-linkedin-in"></i></a>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-google"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="topLogoNav">
+        <!--Top navigation and logo-->
+        <div class="container">
+            <div class="row">
+                <div class="col" style="padding-top:50px;">
+                    <!--Navigation Menu-->
+                    <ul class="topNav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="experience.html">Work Experience</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <!--Logo in Images-->
+                    <img class="topLogo float-right rounded" width="200" src="images/JohnFrancis.jpg" onclick="playTheme();">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End Header Template-->
+    <div class="aboutContent">
+        <div class="container">
+            <div class="row">
+                <!--Page Content-->
+                <div class="col">
+                    <h1>Contact</h1>
+                    <h3></h3>
+                    <p></p>
+                    <p> </p>
+                    <table class="ContactTable table table-borderless">
+                        <!-- <thead>
+                            <tr>
+                                <th scope="col">Service</th>
+                                <th scope="col">Description</th>
+                                <th scope="col" width="200px">Pricing </th>
+                            </tr>
+                        </thead> -->
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <h3>John Francis</h3>
+                                    <p>1207 Stonecrop Ln.<br>
+                                        Joliet, Il, 60431</p>
+                                    Phone: <a href="callto:1-815-374-0929">1-815-374-0929</a><br>
+                                    Email: <a href="mailto:jfrancis38@my.devry.edu?subject=Resume from Website">jfrancis38@my.devry.edu</a><br><br>
+                                    <div class="form-container">
+                                        <h2>Contact Form</h2>
+                                        <form name="contactForm" method="post" onsubmit="return validate()" action="#"> <label for="name">* Name</label> <input type="text" id="name" name="name" placeholder="Your name"> <span class="errors"></span>
+                                              <label for="email">* Email</label> <input type="text" placeholder="Email address" id="email" name="email"> <span class="errors"></span>
+                                              <label for="phone">* Phone</label> <input type="text" placeholder="Phone number" id="phone" name="phone"> <span class="errors"></span>
+                                            <label for="subject">* Message</label> <textarea placeholder="Your message" cols="132" rows="5" name="subject" id="subject"></textarea> <span class="errors"></span><br>
+                                              <button type="submit" value="Submit">Submit</button>
+                                            <script>
+                                                var validate = function(e) {
+                                                    var fields = document.querySelectorAll('.form-container textarea, .form-container input[type="text"]');
+                                                    var regEx;
+                                                    var removeSpan;
+                                                    var par;
+                                                    var check = false;
+                                                    var val;
+                                                    var errArr = [];
+                                                    for (var i = 0; i < fields.length; i++) {
+                                                        if (fields[i].value === "") {
+                                                            if (fields[i].nextElementSibling.classList.contains('error')) {
+                                                                removeSpan = fields[i].nextElementSibling;
+                                                                par = fields[i].parentNode;
+                                                                par.removeChild(removeSpan);
+                                                                fields[i].nextElementSibling.innerHTML = " " + fields[i].placeholder + " is required.";
+                                                                fields[i].style.boxShadow = "0 0 2px 1px #cc0001";
+                                                                check = false;
+                                                                errArr.push(fields[i]);
+                                                            }
+                                                            fields[i].nextElementSibling.innerHTML = " " + fields[i].placeholder + " is required.";
+                                                            fields[i].style.boxShadow = "0 0 2px 1px #cc0001";
+                                                            check = false;
+                                                            errArr.push(fields[i]);
+                                                        } else {
+                                                            //check if message and name values contain valid characters.
+                                                            if (fields[i].id !== 'email' && fields[i].id !== 'phone') {
+                                                                val = isValidChar(fields[i]);
+                                                                if (val === false) {
+                                                                    fields[i].nextElementSibling.innerHTML = "Are you trying to HACK ME?";
+                                                                    fields[i].style.boxShadow = "0 0 2px 1px #cc0001";
+                                                                    check = false;
+                                                                    errArr.push(fields[i]);
+                                                                } else {
+                                                                    fields[i].nextElementSibling.innerHTML = "";
+                                                                    fields[i].style.boxShadow = "none";
+                                                                    check = true;
+                                                                }
+                                                            }
+                                                            if (fields[i].id === 'phone') {
+                                                                val = isValidPhone(fields[i]);
+                                                                if (val === false) {
+                                                                    fields[i].nextElementSibling.innerHTML = "10 Digit Phone number is required";
+                                                                    fields[i].style.boxShadow = "0 0 2px 1px #cc0001";
+                                                                    check = false;
+                                                                    errArr.push(fields[i]);
+                                                                } else {
+                                                                    fields[i].nextElementSibling.innerHTML = "";
+                                                                    fields[i].style.boxShadow = "none";
+                                                                    check = true;
+                                                                }
+                                                            }
+                                                            if (fields[i].id === 'email') {
+                                                                val = isValidEmail(fields[i]);
+                                                                if (val === false) {
+                                                                    fields[i].nextElementSibling.innerHTML = "Your email address is not valid.";
+                                                                    fields[i].style.boxShadow = "0 0 2px 1px #cc0001";
+                                                                    check = false;
+                                                                    errArr.push(fields[i]);
+                                                                } else {
+                                                                    fields[i].nextElementSibling.innerHTML = "";
+                                                                    fields[i].style.boxShadow = "none";
+                                                                    check = true;
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                    if (check === false) {
+                                                        var count = 0;
+                                                        var toErr = setInterval(function() {
+                                                            var e = errArr[0].offsetTop + -25;
+                                                            var pos = Math.abs(e);
+                                                            if (count < pos) {
+                                                                count++;
+                                                                window.scrollTo(0, count);
+                                                            } else {
+                                                                clearInterval(toErr);
+                                                            }
+                                                        }, 1);
+                                                    }
+                                                    return check
+                                                    // Helper functions.  
+                                                    function isValidEmail(e) {
+                                                        regEx = /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/;
+                                                        var email = e.value;
+                                                        if (!regEx.test(email)) {
+                                                            return false;
+                                                        }
+                                                    }
+
+                                                    function isValidChar(e) {
+                                                        regEx = /^[a-zA-Z@#$%!?^&*()_+\-=\[\]{};':"\\|,.\/? ]*$/;
+                                                        var value = e.value;
+                                                        if (!regEx.test(value)) {
+                                                            return false;
+                                                        }
+                                                    }
+
+                                                    function isValidPhone(e) {
+                                                        regEx = /^[+]?[(]?[+]?\d{2,4}[)]?[-\s]?\d{2,8}[-\s]?\d{2,8}$/;
+                                                        var value = e.value;
+                                                        if (!regEx.test(value)) {
+                                                            return false;
+                                                        }
+                                                    }
+                                                };
+
+                                            </script>
+                                        </form>
+                                    </div>
+                                </td>
+                                <td class="right">
+                                    <h4></h4>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <h3></h3>
+                                    <p><br>
+
+                                </td>
+                                <td class="right">
+                                    <h4></h4>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <h3></h3>
+                                    <p><br>
+                                    </p>
+                                </td>
+                                <td class="right">
+                                    <h4></h4>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Start Footer-->
+    <div class="footer">
+        <p><strong>John Francis</strong>
+
+            &bull; 1207 Stonecrop Ln., Joliet, Il &bull; 1-815-374-0929 <br>
+            &copy; John Francis, all rights reserved <br>
+            <script>
+                document.write("Page Last Modified: " + lastModified() + " @ " + GetTime());
+
+            </script>
+        </p>
+
+    </div>
+    <!--End Footer-->
+</body>
+
+</html>
